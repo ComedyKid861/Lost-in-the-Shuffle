@@ -1,0 +1,1803 @@
+:: StoryTitle
+Lost in the Shuffle
+
+
+:: StoryData
+{
+  "ifid": "9797A6E4-73D3-4BC6-A712-8B1739EAB40A",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Title",
+  "zoom": 1
+}
+
+
+:: #4BlackBox# {"position":"675,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Enter the password:
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "#338">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Continue->Open the package]]
+			<</replace>>
+		<<elseif _password is "338">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Continue->Open the package]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: (Smash the Screen) {"position":"475,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+How am I supposed to pay my debt without a computer?
+
+Game Over, [[Play Again]] 
+
+
+
+[[ERROR: Enter Code 3 to Repair]]
+
+
+:: *Fight* {"position":"875,225","size":"100,100"}
+<img src="PHOTOSGAME/Betrayal.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+You stand breathing heavily after seeing what you've done. There's no narration now. The voices are silent. 
+
+"I told you to get out of my head."
+
+
+Don't even play again.
+
+You chose this.
+
+You __chose__ evil.
+
+Go home.
+
+Ending Unlocked: Betrayal Ending
+
+<<set setup.achievements.BetrayalEnding to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+
+[[Play Again]] 
+
+
+:: *Punch customer* {"position":"375,125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+You have been fired. Please try again.
+
+[[Play Again]] 
+
+
+:: .. I'm sorry {"position":"775,325","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+It's okay. You can close the game. You don't have to click unless you're having fun.
+
+[[I'm Having Fun]] 
+
+
+:: ... {"position":"775,225","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Why are you still here?
+
+[[I'm just clicking through]]
+
+[[.. I'm sorry]]
+
+[[*Fight*]]
+
+
+:: 1 {"position":"275,725","size":"100,100"}
+[[Unwrap->2]]
+
+
+:: 10 {"position":"1175,725","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Great. Thank you. That's all. Here's Today's pay:
+
++4000$
+Current debt is now 145000.
+
+
+[[Begin Level- Day 3/10]] 
+
+[[Unwrap->11]]
+
+
+:: 11 {"position":"1275,725","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Alright. That's enough. There no need to take it to 11.
+
+Achievement Get: Take it to 11
+
+<<set setup.achievements.eleven to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+[[Begin Level- Day 3/10]] 
+
+
+:: 11$ {"position":"775,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Deal of a lifetime
+
+[[Keep going]]
+
+
+:: 11. {"position":"1075,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Nice job. How's that for cranking it to eleven?
+
+Ending Unlocked: Ending 11
+
+[[Play Again]] 
+
+<<set setup.achievements.Endingeleven to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: 110$ {"position":"675,325","size":"100,100"}
+Rip-off
+*Leaves*
+
+[[Third Customer]] 
+
+
+:: 11? {"position":"275,1525","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Are you willing to risk it all?
+
+[[Yes->eleven]]
+
+[[No->Continue]] 
+
+
+:: 2 {"position":"375,725","size":"100,100"}
+[[Unwrap->3]]
+
+
+:: 20$ {"position":"375,325","size":"100,100"}
+What a steal!!
+
+[[Third Customer]]
+
+
+:: 22$ {"position":"675,1625","size":"100,100"}
+DEATH
+
+[[Begin Level- Day 11/10]] 
+
+
+:: 250$ {"position":"475,425","size":"100,100"}
+*Takes out 30$*
+
+Here you go
+
+[[Fourth Customer]]  or  [[Close Early]]
+
+
+:: 3 {"position":"475,725","size":"100,100"}
+[[Unwrap->4]]
+
+
+:: 300$ {"position":"575,425","size":"100,100"}
+*Takes out 80$*
+Here you go
+[[Fourth Customer]] or [[Close Early]] 
+
+
+:: 33$ {"position":"575,1625","size":"100,100"}
+DEATH
+
+[[Begin Level- Day 11/10]] 
+
+
+:: 4 {"position":"575,725","size":"100,100"}
+[[Unwrap->5]]
+
+
+:: 5 {"position":"675,725","size":"100,100"}
+[[Unwrap->6]]
+
+
+:: 50$ {"position":"475,325","size":"100,100"}
+OK
+
+[[Third Customer]] 
+
+
+:: 6 {"position":"775,725","size":"100,100"}
+[[Unwrap->7]]
+
+
+:: 7 {"position":"875,725","size":"100,100"}
+[[Unwrap->8]]
+
+[[Glace at shiny metal]]
+
+
+:: 8 {"position":"975,725","size":"100,100"}
+[[Unwrap->9]]
+
+
+:: 9 {"position":"1075,725","size":"100,100"}
+[[Unwrap->10]]
+
+
+:: 95$ {"position":"575,325","size":"100,100"}
+Perfect 
+
+
+Gained Code 1: 23
+
+[[Third Customer]] 
+
+
+:: Accuse {"position":"675,425","size":"100,100"}
+I didn't say that I said it was 250$
+*Holds out the money*
+Here, it's 300$, 250 for the shirt, 50 for you
+
+[[Take it]] or [[Report]]
+
+
+:: Achievements {"position":"75,425","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Achievements:
+
+<<if setup.achievements.StarlightEnding>>
+Achievement Get: Starlight Ending- Congrats Bud, Let's go home
+<<else>>
+🔒 Escape???
+<</if>>
+<<if setup.achievements.SunsetEnding>>
+Achievement Get: Sunset Ending- Can't save them all
+<<else>>
+🔒 Death???
+<</if>>
+<<if setup.achievements.NeonEnding>>
+Achievement Get: Neon Ending- City living with an ocean view
+<<else>>
+🔒 Just the Highlights.
+<</if>>   
+<<if setup.achievements.DebtEnding>>
+Achievement Get: Debt Ending- The cycle never ends
+<<else>>
+🔒 No Way Out???
+<</if>>   
+<<if setup.achievements.DebtFree>>
+Achievement Get: Debt Free- Pay off your debt
+<<else>>
+🔒 The End???
+<</if>>   
+<<if setup.achievements.BetrayalEnding>>
+Achievement Get: Betrayal Ending- Don't come back here
+<<else>>
+🔒 Killer???
+<</if>>  
+<<if setup.achievements.eleven>>
+Achievement Get: Take it to 11- Took it too far
+<<else>>
+🔒 11???
+<</if>>  
+<<if setup.achievements.Endingeleven>>
+Achievement Get: Ending 11- Cranked it to 11
+<<else>>
+🔒 Finale???
+<</if>>  
+<<if setup.achievements.RosettaStone>>
+Achievement Get: Rosetta Stone- The answer to it all
+<<else>>
+🔒 Key???
+<</if>>  
+
+[[Play Again]] 
+
+
+:: Ask about his plan {"position":"1075,1425","size":"100,100"}
+I'm going to meet eith my family again. And then I'm going to propose to my wife. I just need to find a ring.
+
+[[Give item]]
+
+[[Tell him your plans]]
+
+
+:: Ask his name? {"position":"575,1225","size":"100,100"}
+Oh. It's Jake.
+
+But you can me jailbird.
+
+[[Why does that sound familiar?]]
+
+[[I'll see you later, Jake]]
+
+
+:: Begin Hacking {"position":"575,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Available Hacks:
+
+[[PirateoftheCs]]
+
+[[#4BlackBox#]]
+
+
+:: Begin Level- Day 1/10 {"position":"75,225","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+*Make sure to save first*
+
+[[First Customer]]
+
+
+:: Begin Level- Day 10/10 {"position":"75,1525","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+It's collection day. Let's review your debt.
+Initial debt-155000$
+Amount paid-150000$
+Interest-5000$
+Current Debt-10000$
+Current Balance-0$
+
+[[Continue]]
+
+or...
+
+[[11?]]
+
+
+:: Begin Level- Day 11/10 {"position":"75,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Time to crank it to 11!
+
+[[GO!]]
+
+
+:: Begin Level- Day 2/10 {"position":"75,725","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome, we've got a simple job today. Just click through open open this as fast as possible.
+
+[[Well wrapped Box]]
+
+
+:: Begin Level- Day 3/10 {"position":"75,825","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Don't worry. Today's break day. You've got the day off.
+
+[[What do I do then?]]
+
+
+:: Begin Level- Day 4/10 {"position":"75,925","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome back! Ready for a day of difficult manual labor?
+
+[[yes->Good]] 
+
+[[no->Too bad]]
+
+
+:: Begin Level- Day 5/10 {"position":"75,1025","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Tough one today. Contraband checks. Be carful in there.
+
+[[Open first box]]
+
+
+:: Begin Level- Day 6/10 {"position":"75,1125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Hey man, thanks for letting me get that *thing* into the cell.
+
+[[What was that about?]]
+
+
+:: Begin Level- Day 7/10 {"position":"75,1225","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Alright. Today's the day. It's time. Let's do it.
+
+[[Revenge]]
+
+
+:: Begin Level- Day 8/10 {"position":"75,1325","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Working time! Today your going to be in the kitchen. Be ready. 
+
+[[Start cooking]]
+
+
+:: Begin Level- Day 9/10 {"position":"75,1425","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Back to work todaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-----
+
+[[Run]]
+
+[[Call Jake]]
+
+[[Steal a car]]
+
+
+:: Begin Working {"position":"175,125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome to the store, this jobs pretty simple, just answer the customers questions and you'll get paid. Ready to start your first day?
+
+[[Begin Level- Day 1/10]]       or      [[Quit Early]]
+
+
+:: Call Jake {"position":"775,1425","size":"100,100"}
+You call Jake. He waits for the gaurds to leave the hallway before stealing a car. "Time to go." he says. 
+
+[[Get in]]
+
+
+:: Call gaurd {"position":"2075,1025","size":"100,100"}
+I knew I couldn't trust you!
+
+*They stab the gaurd*
+*They grab the gaurd's gun and shoot you*
+
+You died.
+
+[[Begin Level- Day 5/10]] 
+
+[[Play Again]] 
+
+
+:: Can I go? {"position":"675,225","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Oh. Yeah. You can leave. Sorry for making you play. 
+
+
+...
+
+
+...
+
+
+
+...
+
+[[...]]
+
+
+:: Check Message {"position":"775,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Hello M0usetrap500, here is your account code:
+
+5020
+
+From:
+@PirateoftheCs
+
+[[Return]]
+
+
+:: Check tag {"position":"275,325","size":"100,100"}
+95$
+
+Balancy Shirt 
+
+[[Second Customer]] 
+
+
+:: Check total {"position":"375,425","size":"100,100"}
+Total charge: 250$
+
+[[Accuse]] or [[Third Customer]] 
+
+
+:: Close {"position":"75,625","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Current debt is now 149000.
+
+A account error has transferred your full account towards paying debts, you will not be able to save up until debt is paid, Neccesities will be taken out of your paycheck.
+
+[[Begin Level- Day 2/10]] 
+
+
+:: Close Early {"position":"75,525","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Current debt is now 150000.
+
+A account error has transferred your full account towards paying debts, you will not be able to save up until debt is paid, Neccesities will be taken out of your paycheck.
+
+[[Begin Level- Day 2/10]]
+
+
+:: Code1 {"position":"1175,25","size":"100,100"}
+<img src="PHOTOSGAME/Money.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome. Your debt has been fully paid by user @PirateoftheCs.
+Thank you, Robert Banks
+
+[[PirateoftheCsGame]] 
+
+Achievement Get: Debt Free
+<<set setup.achievements.DebtFree to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: Code2 {"position":"1075,225","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+11 ፲፩ 𒌋𒐕 十一 열하나 ١١ ११ ১১ ౧౧ ௰௧ ๑๑ ૧૧ ၁၁ ൧൧ ୧୧ ෧෧ ១១
+
+Achievement Get: Rosetta stone
+
+<<set setup.achievements.RosettaStone to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: Continue {"position":"175,1525","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Due to not begin able to pay your debt you will be given a permanant cell until the full amount is paid and 200% interest per week. Thank you.
+
+Ending Unlocked-Debt Ending
+
+[[Play Again]] 
+
+<<set setup.achievements.DebtEnding to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: Count {"position":"275,425","size":"100,100"}
+There are two tens, a hundred, and two fifty's
+
+[[Third Customer]] 
+
+
+:: Crank it 2 {"position":"275,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+11
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+[[Stop]]
+
+
+:: Decline {"position":"375,525","size":"100,100"}
+The man leaves
+
+[[Close]] 
+
+
+:: Deny {"position":"375,1025","size":"100,100"}
+Let me through!
+
+[[Pass through]] 
+
+[[Deny again]]
+
+
+:: Deny again {"position":"475,1025","size":"100,100"}
+Why?
+
+[[Open second box]] 
+
+
+:: Dinner {"position":"975,1325","size":"100,100"}
+Now you're making the steak. How long do you cook it?
+
+[[Rare]]
+[[Medium-Rare]]
+[[Medium->Medium steak]]
+[[Medium-Well]]
+[[Well Done]]
+
+
+:: Don't risk it {"position":"975,1425","size":"100,100"}
+Alright. I'll take you back.
+He drops you off in front of the prison and you tell the gaurds he kidnapped you.
+He already drove off. 
+
+[[Begin Level- Day 10/10]] 
+
+
+:: Drive fast {"position":"675,1425","size":"100,100"}
+You floor it trying to get as far as possible from the cops. Then one of them slams into the side of your car and the car flips. The car begins rolling down a hill. You gun goes off several times in your pocket, shooting you in the ribs and legs. You crawl out and lean against the car bleeding out, and then you look at the beautiful sunset as the cops surround you. And then you die.
+
+Ending unlocked: Sunset Ending
+
+[[Play Again]] 
+
+<<set setup.achievements.SunsetEnding to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: ERROR: Enter Code 3 to Repair {"position":"575,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Enter the password:
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "coder">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Continue->In the computer]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>
+
+
+
+
+:: Enjoy the world {"position":"475,825","size":"100,100"}
+You walk outside and smell the fresh air, go to the park, and enjoy the day. Then you go back to jail.
+
+[[Begin Level- Day 4/10]] 
+
+
+:: Enter {"position":"475,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome @Mo0usetrap500!
+
+You have one message
+
+[[Check Message]] or [[Begin Hacking]]
+
+
+:: Enter Code 1 {"position":"1075,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Enter the password:
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "23">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Continue->Code1]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: Enter Code 2 {"position":"1075,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Enter the password:
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "spent">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Continue->Code2]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: Enter Code: JAILBREAK {"position":"975,425","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Enter the code:
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "jailbird">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[GO->Starlight Ending]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>
+
+
+
+
+:: Final box {"position":"1575,1025","size":"100,100"}
+A knife.
+
+[[Pass through->pass through knife]] 
+
+[[What is this?]]
+
+[[Deny->deny knife]]
+
+[[Call gaurd]]
+
+
+:: First Customer {"position":"175,225","size":"100,100"}
+Hello, Do you know where the bread is?
+
+[[The bread is in isle three]] or [[*Punch customer*]] or [[You can find it yourself]]
+
+
+:: Fourth Customer {"position":"175,525","size":"100,100"}
+Take this for me
+*Holds out package*
+
+[[Take]] or [[Decline]]
+
+
+:: GO! {"position":"175,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Crank it!
+
+*You will not be able to  return at this point, please select as fast as possible, good luck*
+
+[[One->Continue]]
+
+[[Two->Continue]] 
+
+[[Three->Continue]] 
+
+[[Four->Continue]] 
+
+[[Five->Continue]] 
+
+[[Six->Continue]] 
+
+[[Seven->Continue]] 
+
+[[Eight->Continue]] 
+
+[[Nine->Continue]] 
+
+[[Ten->Continue]] 
+
+[[Eleven->Crank it 2]]
+
+
+:: Get in {"position":"875,1425","size":"100,100"}
+You get in the car and he starts driving toward the city.
+"So" he says.
+"What's your plan"
+
+[[Stay with the neon lights]]
+
+[[Don't risk it]]
+
+[[Ask about his plan]]
+
+
+:: Give item {"position":"1275,1425","size":"100,100"}
+Enter item code: 
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "40">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Give ring->Ring]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: Glace at shiny metal {"position":"875,625","size":"100,100"}
+Code 2 is "spent"
+
+[[Unwrap->8]]
+
+
+:: Good {"position":"275,925","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Good
+
+[[Work hard]] 
+
+[[Skip out on working]] 
+
+
+:: Hammer Soft {"position":"775,925","size":"100,100"}
+Nothing happens
+
+[[Hammer hard]] 
+
+
+:: Hammer hard {"position":"675,925","size":"100,100"}
+The metal begins to shapen more 
+
+[[Hammer hard->Hammer hard 2]]
+
+[[Hammer soft->Hammer soft 2]]
+
+
+:: Hammer hard 2 {"position":"875,925","size":"100,100"}
+The metal is nearly done
+
+[[Hammer hard->hammer hard 3]]
+[[Hammer Soft->hammer soft 3]]
+
+
+:: Hammer soft 2 {"position":"975,925","size":"100,100"}
+Nothing happens
+
+[[Hammer hard 2]] 
+
+
+:: How do I pay that off? {"position":"75,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Get a job.
+
+Note: Saving after each day of work is recommended
+
+[[Begin Working]] 
+
+
+:: I can help you out {"position":"375,1125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Are you sure?
+
+[[Yes->Yes, Sir]]
+
+[[Yes, Sir]]
+
+[[Yes I am->Yes, Sir]]
+
+[[JUST PICK YES->Yes, Sir]]
+
+
+:: I'll see you later, Jake {"position":"775,1225","size":"100,100"}
+Hey. If you ever need me to break you out. Password is "jailbird", all lowercase. It works on those JAILBREAK locks. Tough ones to crack open.
+
+"Thanks"
+
+[[Begin Level- Day 8/10]] 
+
+
+:: I'm Having Fun {"position":"875,325","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Great. I'm glad you're having fun. good luck. Here, i'll even let you chose between playing the code section or the first story:
+
+[[Code Section->In the computer]] 
+
+[[First story->How do I pay that off?]] 
+
+
+:: I'm just clicking through {"position":"875,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Okay,click this:
+
+[[I'm Having Fun]] 
+
+[[Nice try]]
+
+
+:: In the computer {"position":"675,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Entering account @M0usetrap500
+
+...
+
+Loading
+
+
+...
+
+[[Enter]]
+
+
+:: Keep going {"position":"875,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Solve. 
+7+4=
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "11">>
+			<<replace "#pw-form">>
+				✅ Correct!
+				[[Continue->eleventy]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: Kill him {"position":"375,1425","size":"100,100"}
+You shoot him anyway. The other gaurds hear the gunshots and run over. They kill you instantly. You die slowly and painfully. Killer.
+
+[[Begin Level- Day 9/10]] 
+
+
+:: Let him go {"position":"475,1425","size":"100,100"}
+You let him run away and get in the car. Then you floor it.
+
+[[Drive fast]]
+
+[[Sneak around]]
+
+
+:: Lock 1 {"position":"675,1125","size":"100,100"}
+Password: On Day 1, How much was the first customer shirt?
+
+Answer must be this  format: Ex. (Fifty-Six), or (Seventy-Three).
+That's it, do not write (56) or (Seventy-Three Dollars)
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "Ninety-Five">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Unlock->Lock2]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+If you can't solve then: [[Skip->Begin Level- Day 8/10]] to Day 8.
+
+
+:: Lock2 {"position":"775,1125","size":"100,100"}
+Lock 2: Password; What isle is the bread in?
+Write your answer like this: Ex. (Five), (Sixteen)
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "Three">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Unlock]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: Long {"position":"475,1325","size":"100,100"}
+They're so rubbery. Try again.
+
+[[Start cooking]] 
+
+
+:: Lunch {"position":"575,1325","size":"100,100"}
+Now you're making the burgers. How long do you cook them?
+
+[[Short->short2]]
+[[Medium->medium2]]
+[[Long->long2]]
+
+
+:: Medium {"position":"375,1325","size":"100,100"}
+Nice. Love a good omlette.
+
+[[Lunch]] 
+
+
+:: Medium steak {"position":"1275,1325","size":"100,100"}
+Nice. 
+
+[[Begin Level- Day 9/10]] 
+
+
+:: Medium-Rare {"position":"1175,1325","size":"100,100"}
+Perfect.
+
+[[Begin Level- Day 9/10]] 
+
+
+:: Medium-Well {"position":"1375,1325","size":"100,100"}
+A little overcooked.
+
+[[Dinner]] 
+
+
+:: NOW. {"position":"375,1225","size":"100,100"}
+A tall man exits the room shutting the door behind him. It barely stays open. We stab him in the back and shove his body in the corner. Then we count to three.
+
+One
+
+Two
+
+[[Three!]]
+
+
+:: Nice try {"position":"975,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Aw whatever man. Go click something then. 
+
+[[Play Again]] 
+
+[[I'm Having Fun]] 
+
+
+:: No {"position":"275,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+You did not pay your debt, here is your current balance:
+
+Debt: 155000$
+Balance: 5020$
+
+[[How do I pay that off?]] 
+
+
+:: Open first box {"position":"175,1025","size":"100,100"}
+A bunch of food
+
+[[Pass through]]
+
+[[Deny]]
+
+
+:: Open second box {"position":"575,1025","size":"100,100"}
+A box with clothes, and 20$
+
+[[Pass through->PassThrough2]] 
+
+[[Pass through, but keep the money]]
+
+[[Deny->deny2]]
+
+
+:: Open the package {"position":"775,125","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+I'm assuming you've beaten the game at least once by now. So I've got a few questions for you.
+
+Are you having fun?
+
+[[I'm Having Fun]]
+
+[[This game isn't very fun]]
+
+
+:: Open third box {"position":"1175,1025","size":"100,100"}
+A golden ring, and soap
+
+[[Pass through->passthrough3]] 
+
+[[Pass through, steal the ring]]
+
+[[Deny->deny3]]
+
+
+:: Pass through {"position":"275,1025","size":"100,100"}
+"Thank you"
+
+[[Open second box]]
+
+
+:: Pass through, but keep the money {"position":"875,1025","size":"100,100"}
+Hey, I was supposed to have money in here. Hey give me my money back
+
+[[Return money]]
+
+[[No->steal]]
+
+
+:: Pass through, steal the ring {"position":"1375,1025","size":"100,100"}
+Thank you
+*Unnoticed*
+
+Item code:40
+
+[[Final box]] 
+
+
+:: PassThrough2 {"position":"675,1025","size":"100,100"}
+Thank you
+
+[[Open third box]]
+
+
+:: PirateoftheCs {"position":"875,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Enter the password:
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "5020">>
+			<<replace "#pw-form">>
+				✅ Password accepted!
+				[[Continue to site->PirateoftheCsGame]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: PirateoftheCsGame {"position":"975,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome to Pirate of the C's
+
+[[Enter Code 1]]
+
+[[Enter Code 2]] 
+
+[[Continue Hacking->Begin Hacking]] 
+
+
+:: Play Again {"position":"175,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Welcome prisoner #118, your current debt is 155000$, would you like to pay it now?
+
+<<audio "bgm" play loop>>
+<<audio "bgm" volume 0.02>>   
+
+[[Yes]]     or      [[No]]
+
+
+[[Back to Title Screen->Title]]
+
+
+:: Price {"position":"475,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+How much?
+
+[[33$]]
+
+[[22$]]
+
+[[11$]]
+
+
+:: Quit {"position":"575,925","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Alright, good. You're in debt. Good luck out there.
+
+[[Begin Level- Day 4/10]] 
+
+[[Play Again]] 
+
+
+:: Quit Early {"position":"275,125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Notice: Due to quitting your job, your debt has reset, you will need to begin working from Day 1 to pay it off. 
+
+Game over, [[Play Again]] 
+
+[[You sure about that?]]
+
+
+:: Rare {"position":"1075,1325","size":"100,100"}
+Undercooked.
+Try again.
+
+[[Dinner]] 
+
+
+:: Report {"position":"875,425","size":"100,100"}
+*The woman is kicked out* 
+
+[[Fourth Customer]] or [[Close Early]] 
+
+
+:: Return {"position":"475,225","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Welcome @Mo0usetrap500!
+
+You have no messages
+
+[[Begin Hacking]]
+
+
+:: Return money {"position":"975,1025","size":"100,100"}
+Thank you
+
+[[Open third box]] 
+
+
+:: Revenge {"position":"175,1225","size":"100,100"}
+Alright. Here's the Plan. When just one guy's left in and the last guy walks out. We stab the wist guy. Then we run in on the second. Got it? Good. Don't mess this up.
+
+[[Wait in the hallway]]
+
+
+:: Ring {"position":"1375,1425","size":"100,100"}
+You hand him the ring you stole. 
+He stares at it.
+"Thank you" he says.
+"What are you going to do?"
+
+[[I'm not risking anything->Don't risk it]]
+
+[[City Living->Stay with the neon lights]]
+
+
+:: Run {"position":"175,1425","size":"100,100"}
+You run. You make it our the cell door before three officers pin you down. Try again.
+
+[[Begin Level- Day 9/10]] 
+
+
+:: Second Customer {"position":"175,325","size":"100,100"}
+What does this cost?
+
+[[Check tag]] or [[20$]] or [[50$]] or [[95$]] or [[110$]]
+
+
+:: Short {"position":"275,1325","size":"100,100"}
+Good. Nice runny eggs.
+
+[[Lunch]]
+
+
+:: Skip out on working {"position":"475,925","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+You're going to skip work? You might as well quit!
+
+[[Quit]]
+
+[[Work hard]] 
+
+
+:: Sneak around {"position":"575,1425","size":"100,100"}
+The cops are loooking for the car you're in. You step out with your hands behind your head and they arrest you. This time you're getting a life sentence.
+
+[[Begin Level- Day 9/10]] 
+
+
+:: So it's done? {"position":"275,1125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Not quite. Couple more things to fix. Why?
+
+[[I can help you out]]
+
+
+:: Starlight Ending {"position":"975,525","size":"100,100"}
+<img src="PHOTOSGAME/Helicopter.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+The heli drops quick and the guards are all taken out.
+"Congrats bud."
+It's Jake
+You're free.
+It's time to go back home.
+
+[[Play Again]] 
+
+Ending Unlocked: Starlight Ending
+
+<<set setup.achievements.StarlightEnding to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: Start cooking {"position":"175,1325","size":"100,100"}
+First breakfast.
+You're making eggs. How long do you cook them?
+
+[[Short]]
+[[Medium]]
+[[Long]]
+
+
+:: Stay with the neon lights {"position":"1475,1425","size":"100,100"}
+<img src="PHOTOSGAME/City.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+You pull into a bright city lit up by neon billboards. You're ready to live under the neon lights. It's beautiful city living with an ocean view.
+
+Ending Unlocked: Neon Ending
+
+[[Play Again]] 
+
+<<set setup.achievements.NeonEnding to true>>
+<<run memorize('achievements', setup.achievements)>>   
+
+
+:: Steal a car {"position":"275,1425","size":"100,100"}
+You walk out with a pistol held to the gaurd and he escorts you out.
+
+[[Kill him]]
+
+[[Let him go]]
+
+
+:: Stop {"position":"375,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+Type 11
+
+<div id="pw-form">
+	<<textbox "_password" "" autofocus>>
+	<<button "Submit">>
+		<<set _password to _password.trim().toLowerCase()>>
+		<<if _password is "11">>
+			<<replace "#pw-form">>
+				✅ 11!!!
+				[[Continue->Price]]
+			<</replace>>
+		<<else>>
+			<<replace "#pw-error">>
+				❌ Incorrect password. Try again.
+			<</replace>>
+		<</if>>
+	<</button>>
+</div>
+<span id="pw-error"></span>   
+
+
+:: StoryInit {"position":"75,325","size":"100,100"}
+<<set setup.achievements to recall('achievements', {})>>   
+<<cacheaudio "bgm" "Music/Backgroundmusic.wav">>   
+
+
+:: Take {"position":"275,525","size":"100,100"}
+It is a black package labelled "#338"
+
+[[Close]]
+
+
+:: Take it {"position":"775,425","size":"100,100"}
+*Takes the money*
+
+Get out
+
+[[Fourth Customer]] or [[Close Early]] 
+
+
+:: Talk to your family {"position":"275,825","size":"100,100"}
+You drive home for the day, and pull into the driveway. You walk out onto the sidewalk and walk up to your family. Your wife and kids look shocked to see you.
+
+"Why are you here?"
+
+"You forgot us, so we forgot you"
+
+"Go home"
+
+The day is more tiring than the work you have to do. You drive back to jail and cry on the way back. What's the point of escaping debt without  a family to go back to?
+
+[[Begin Level- Day 4/10]] 
+
+
+:: Talk to your friends {"position":"375,825","size":"100,100"}
+You walk into the old lakehouse. You barely recognize each other. You spend some time together and it's nice. Then you go back to jail.
+
+[[Begin Level- Day 4/10]] 
+
+
+:: Tell him your plans {"position":"1175,1425","size":"100,100"}
+"What about you?" he asks?
+
+[[I'm not risking anything->Don't risk it]] 
+
+[[City Living->Stay with the neon lights]] 
+
+
+:: That night {"position":"575,1125","size":"100,100"}
+There are two locks
+
+[[Lock 1]]
+
+
+:: The bread is in isle three {"position":"375,225","size":"100,100"}
+Thank you
+
+[[Second Customer]] 
+
+
+:: Third Customer {"position":"175,425","size":"100,100"}
+Hello, Can you count this? My total is 220$.
+
+[[Count]]  or  [[Check total]] or [[250$]]  or [[300$]]
+
+
+:: This game isn't very fun {"position":"575,225","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Oh.  I, umm. Wow. Ok. I didn't think you would pick this one to be honest. Why would you play twice if your not having fun?
+
+[[Just kidding->I'm Having Fun]] 
+
+[[Can I go?]]
+
+
+:: Three! {"position":"475,1225","size":"100,100"}
+We run in and my partner pins the man to the ground holding the knife to him.
+
+"So.."
+
+"What did you do?"
+
+"It's too late." The man says. "She's dead,
+
+Then my partner slits the mans throat and we both sneak out.
+
+[[Ask his name?]]
+
+
+:: Title {"position":"75,25","size":"100,100"}
+[[Start Game->Play Again]] 
+
+
+[[Achievements]] 
+
+
+:: Too bad {"position":"175,925","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Too bad
+
+[[Work hard]]
+
+[[Skip out on working]]
+
+
+:: Unlock {"position":"875,1125","size":"100,100"}
+Great, that should stay unlocked overnight. We can come back tomorrow morning.
+
+[[Begin Level- Day 7/10]] 
+
+
+:: Wait in the hallway {"position":"275,1225","size":"100,100"}
+Wait...
+
+Wait...
+
+Wait...
+
+Wait...
+
+[[NOW.]]
+
+
+:: Well Done {"position":"1475,1325","size":"100,100"}
+You're sick.
+
+[[Dinner]] 
+
+
+:: Well wrapped Box {"position":"175,725","size":"100,100"}
+[[Unwrap->1]]
+
+
+:: What do I do then? {"position":"175,825","size":"100,100"}
+I don't know. Talk to someone. Enjoy the day. Then tomorrow, back to working off your debt.
+
+[[Talk to your family]]
+
+[[Talk to your friends]]
+
+[[Enjoy the world]]
+
+
+:: What is this? {"position":"1775,1025","size":"100,100"}
+Just let me through. I've got a problem to fix.
+
+[[What problem?]]
+
+[[Deny->deny knife]] 
+
+[[Pass through->pass through knife]] 
+
+[[Call gaurd]] 
+
+
+:: What problem? {"position":"1875,1025","size":"100,100"}
+__My__ problem. You don't want to get involved. Let me through I'll tell you later.
+
+[[Pass through->pass through knife]] 
+
+[[deny knife]] 
+
+[[Call gaurd]] 
+
+
+:: What was that about? {"position":"175,1125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+These guys in the yard stole from me. I had to get it back. Simple as that.
+
+[[So it's done?]]
+
+
+:: Why does that sound familiar? {"position":"675,1225","size":"100,100"}
+Then it clicks. You recognize him. He's the president of JAILBREAK industries. 
+
+[[Back->Ask his name?]] 
+
+
+:: Work hard {"position":"375,925","size":"100,100"}
+Time to work! Today your going to be hammering scrap metal. You must either hammer hard or soft to shape the metal. Here's the metal scrap:
+
+*Metal scrap noises*
+
+[[Hammer hard]]
+
+[[Hammer Soft]]
+
+
+:: Yes {"position":"375,25","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Your debt was unable to be paid. The maximum amount possible has been paid, please review your balance:
+
+Debt: 155000$
+Balance: 5020$
+
+Transaction: -4020$ from balance
+Tax: 1020$
+Current debt:152000$
+Current Balance: 1000$
+
+
+[[How do I pay that off?]]      or       [[(Smash the Screen)]]
+
+
+:: Yes, Sir {"position":"475,1125","size":"100,100"}
+<img src="PHOTOSGAME/Jail.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+Alright, Tonight is simple. There's a coded lock on his door. I need it opened.
+
+[[That night]] 
+
+
+:: You can find it yourself {"position":"275,225","size":"100,100"}
+Rude.
+
+[[Second Customer]]
+
+
+:: You sure about that? {"position":"975,325","size":"100,100"}
+<img src="PHOTOSGAME/Computer.jpg" style="width:50%; display:block; margin:0 auto;"> 
+
+NOW!
+
+*There is an exposed JAILBREAK branded lock*
+
+[[Enter Code: JAILBREAK]]
+
+
+:: deny knife {"position":"1975,1025","size":"100,100"}
+I need this. Let me through.
+
+[[Pass through->pass through knife]] 
+
+[[Call gaurd]] 
+
+
+:: deny2 {"position":"775,1025","size":"100,100"}
+Why am I denied?
+
+[[Open third box]] 
+
+
+:: deny3 {"position":"1475,1025","size":"100,100"}
+Let me through!
+
+*They stab you and grab the box before running*
+
+You died.
+
+[[Begin Level- Day 5/10]] 
+
+[[Play Again]] 
+
+
+:: eleven {"position":"375,1525","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+It's time.
+
+[[Begin Level- Day 11/10]] 
+
+
+:: eleventy {"position":"975,1625","size":"100,100"}
+<img src="PHOTOSGAME/11.jpg" style="width:50%; display:block; margin:0 auto;">   
+
+1101
+111
+11
+11
+11
+
+
+
+11?
+
+11.
+
+[[11.]]
+
+
+:: hammer hard 3 {"position":"1075,925","size":"100,100"}
+You messed up the forge. Start again
+
+[[Work hard]] 
+
+
+:: hammer hard 4 {"position":"1275,925","size":"100,100"}
+The metal is commpletly ruined. You fail.
+
+[[Begin Level- Day 4/10]] 
+
+[[Play Again]] 
+
+
+:: hammer soft 3 {"position":"1175,925","size":"100,100"}
+You lightly tap the sides. You are almost done.
+
+[[hammer hard->hammer hard 4]]
+
+[[hammer soft->hammer soft 4]]
+
+
+:: hammer soft 4 {"position":"1375,925","size":"100,100"}
+Perfect! you finished the weapon. You finish it by putting it in a mold before it harden and put it in a box and you see words on the side
+
+"Code 3: coder"
+
+[[Begin Level- Day 5/10]] 
+
+
+:: long2 {"position":"875,1325","size":"100,100"}
+Overcooked. Try again.
+
+[[Lunch]]
+
+
+:: medium2 {"position":"775,1325","size":"100,100"}
+Perfect Burger. 
+
+[[Dinner]]
+
+
+:: pass through knife {"position":"1675,1025","size":"100,100"}
+They nod at you and walk through.
+
+[[Begin Level- Day 6/10]] 
+
+
+:: passthrough3 {"position":"1275,1025","size":"100,100"}
+Thank you
+
+[[Final box]]
+
+
+:: short2 {"position":"675,1325","size":"100,100"}
+These are basically raw. Try again.
+
+[[Lunch]] 
+
+
+:: steal {"position":"1075,1025","size":"100,100"}
+"Keep moving"
+
+[[Open third box]] 
+
+
+:: StoryStylesheet [stylesheet]
+body {
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  font-size: 25px;
+  color: #E8557D;
+  background-color: #cfd4da;
+}   
